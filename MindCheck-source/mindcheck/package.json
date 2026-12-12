@@ -1,0 +1,13 @@
+{
+  "name": "mindcheck",
+  "version": "1.0.0",
+  "description": "MindCheck 心理测评平台：自建后端 + 前端动态页面",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindCheck · 心理测评平台</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<style>
+  /* ============ 基础与苹果风设计变量 ============ */
+  :root{
+    --bg:#f5f5f7; --ink:#1d1d1f; --ink2:#515154; --ink3:#86868b;
+    --card:#ffffff; --line:#e8e8ed; --blue:#0071e3; --blue-dark:#0058b0;
+    --green:#30d158; --amber:#ff9f0a; --red:#ff3b30; --purple:#af52de;
+    --radius:18px; --shadow:0 8px 30px rgba(0,0,0,.08);
+    --maxw:1120px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* ============ 顶部导航（sticky，不用 fixed） ============ */
+  nav{position:sticky;top:0;z-index:50;background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+  .nav-inner{max-width:var(--maxw);margin:0 auto;padding:0 24px;height:52px;display:flex;align-items:center;gap:28px}
+  .logo{font-weight:700;font-size:19px;letter-spacing:-.3px}
+  .logo span{color:var(--blue)}
+  .nav-links{display:flex;gap:22px;font-size:14px;color:var(--ink2)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-right{margin-left:auto;display:flex;align-items:center;gap:12px}
+  .btn{border:0;border-radius:980px;padding:8px 18px;font-size:14px;transition:.2s}
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--blue-dark)}
+  .btn-ghost{background:transparent;color:var(--blue);border:1px solid var(--blue)}
+  .btn-ghost:hover{background:rgba(0,113,227,.08)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .user-chip{font-size:14px;color:var(--ink2);display:flex;align-items:center;gap:8px}
+  .avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600}
+
+  /* ============ Hero ============ */
+  .hero{padding:90px 0 60px;text-align:center;background:radial-gradient(1200px 500px at 50% -10%,#e8f0fe 0%,var(--bg) 60%)}
+  .eyebrow{font-size:14px;color:var(--blue);font-weight:600;letter-spacing:.5px;margin-bottom:14px}
+  .hero h1{font-size:clamp(38px,6vw,64px);font-weight:700;letter-spacing:-1.5px;line-height:1.08}
+  .hero h1 .grad{background:linear-gradient(90deg,#0071e3,#af52de,#ff375f);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{max-width:620px;margin:22px auto 32px;color:var(--ink2);font-size:18px}
+  .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn-lg{padding:13px 26px;font-size:16px}
+
+  /* ============ 区块标题 ============ */
+  .section{padding:64px 0}
+  .section-head{text-align:center;margin-bottom:40px}
+  .section-head h2{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.8px}
+  .section-head p{color:var(--ink2);margin-top:10px}
+
+  /* ============ 量表卡片 ============ */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+  .card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;gap:12px}
+  .card:hover{transform:translateY(-4px)}
+  .cat{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--blue);background:#eef5ff;border-radius:8px;padding:4px 10px;width:fit-content}
+  .card h3{font-size:21px;letter-spacing:-.3px}
+  .card .desc{color:var(--ink2);font-size:14px;flex:1}
+  .meta{display:flex;gap:16px;font-size:13px;color:var(--ink3)}
+  .card .foot{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
+  .link{color:var(--blue);font-size:15px}
+  .link:hover{text-decoration:underline}
+
+  /* ============ 特性条 ============ */
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .feat{background:var(--card);border-radius:var(--radius);padding:28px;text-align:center}
+  .feat .ic{font-size:32px;margin-bottom:10px}
+  .feat h4{font-size:17px;margin-bottom:6px}
+  .feat p{color:var(--ink2);font-size:14px}
+
+  /* ============ 表单 / 鉴权 ============ */
+  .auth-wrap{max-width:420px;margin:70px auto;padding:0 24px}
+  .auth-card{background:var(--card);border-radius:22px;padding:36px;box-shadow:var(--shadow)}
+  .auth-card h2{font-size:26px;margin-bottom:6px}
+  .auth-card .sub{color:var(--ink2);font-size:14px;margin-bottom:24px}
+  .field{margin-bottom:18px}
+  .field label{display:block;font-size:13px;color:var(--ink2);margin-bottom:6px}
+  .field input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:15px;background:#fbfbfd}
+  .field input:focus{outline:none;border-color:var(--blue);background:#fff}
+  .err{color:var(--red);font-size:13px;margin-top:10px;min-height:18px}
+  .auth-switch{text-align:center;margin-top:18px;font-size:14px;color:var(--ink2)}
+  .auth-switch a{color:var(--blue)}
+
+  /* ============ 测试页 ============ */
+  .test-top{max-width:720px;margin:40px auto 0}
+  .progress{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:18px 0}
+  .progress i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--purple));width:0;transition:.3s}
+  .q-card{background:var(--card);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow)}
+  .q-no{font-size:13px;color:var(--ink3);margin-bottom:10px}
+  .q-title{font-size:22px;font-weight:600;margin-bottom:24px;letter-spacing:-.3px}
+  .options{display:flex;flex-direction:column;gap:12px}
+  .opt{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:.15s;background:#fbfbfd}
+  .opt:hover{border-color:var(--blue);background:#fff}
+  .opt.sel{border-color:var(--blue);background:#eef5ff}
+  .opt .dot{width:18px;height:18px;border-radius:50%;border:2px solid var(--ink3);flex-shrink:0;position:relative}
+  .opt.sel .dot{border-color:var(--blue)}
+  .opt.sel .dot::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--blue)}
+  .opt .ot{font-size:16px}
+  .test-nav{display:flex;justify-content:space-between;margin-top:26px}
+  .row-actions{display:flex;gap:12px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+
+  /* ============ 结果页 ============ */
+  .result-wrap{max-width:720px;margin:50px auto;padding:0 24px}
+  .result-hero{background:var(--card);border-radius:24px;padding:40px;text-align:center;box-shadow:var(--shadow)}
+  .score-ring{width:150px;height:150px;border-radius:50%;margin:0 auto 20px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .score-ring .num{font-size:38px;font-weight:700}
+  .score-ring .lab{font-size:13px;color:var(--ink2)}
+  .level-tag{display:inline-block;padding:6px 16px;border-radius:99px;font-weight:600;font-size:15px;margin:10px 0}
+  .advice{color:var(--ink2);text-align:left;margin-top:20px;background:#f7f7f9;border-radius:14px;padding:20px}
+  .dim-list{margin-top:24px;display:flex;flex-direction:column;gap:16px}
+  .dim-row{background:var(--card);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+  .dim-row .dh{display:flex;justify-content:space-between;font-size:15px;font-weight:600;margin-bottom:8px}
+  .bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--purple))}
+
+  /* ============ 后台 / 看板 ============ */
+  .dash{padding:40px 0}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-bottom:32px}
+  .stat{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .stat .n{font-size:32px;font-weight:700;letter-spacing:-.5px}
+  .stat .t{color:var(--ink2);font-size:14px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  th,td{padding:14px 16px;text-align:left;font-size:14px;border-bottom:1px solid var(--line)}
+  th{color:var(--ink3);font-weight:600;font-size:12px;text-transform:uppercase}
+  tr:last-child td{border-bottom:0}
+  .table-wrap{overflow-x:auto}
+  .badge{padding:3px 10px;border-radius:8px;font-size:12px;font-weight:600}
+  .b-admin{background:#ffe9ec;color:var(--red)}
+  .b-user{background:#eef5ff;color:var(--blue)}
+  .panel{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);margin-bottom:24px}
+  .panel h3{margin-bottom:16px}
+
+  .toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 22px;border-radius:12px;font-size:14px;z-index:100;opacity:0;transition:.3s;pointer-events:none}
+  .toast.show{opacity:1}
+  .empty{text-align:center;color:var(--ink3);padding:50px 0}
+  .mode-tag{font-size:12px;padding:4px 10px;border-radius:8px;background:#fff3e0;color:var(--amber);margin-left:8px}
+  .mode-tag.cloud{background:#e8f9ee;color:var(--green)}
+  footer{padding:40px 0;text-align:center;color:var(--ink3);font-size:13px}
+  @media(max-width:600px){.nav-links{display:none}.hero{padding:56px 0 40px}.q-card{padding:24px}}
+  /* 隐藏平台注入的 “Generated by Doubao AI” 角标 iframe 与角标覆盖层（角标在 shadow DOM 内） */
+  #miaoda-html-comment,
+  #ccm-html-header-ssr{ display:none !important; width:0 !important; height:0 !important; }
+</style>
+</head>
+<body>
+
+<!-- ============ 顶部导航 ============ -->
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="#/home">Mind<span>Check</span></a>
+    <div class="nav-links" id="navLinks"></div>
+    <div class="nav-right" id="navRight"></div>
+  </div>
+</nav>
+
+<!-- ============ 视图挂载点 ============ -->
+<main id="app"></main>
+
+<footer>
+  <div class="wrap">© Huanyuan（淮远）　|　MindCheck · 心理测评原型　|　测评结果仅供参考，不能替代专业医疗诊断</div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+ *  一、题库数据（临床 / 人格 / 情绪关系）
+ *  schema:
+ *  id 名称 category 分类 tagline 一句话 desc 说明
+ *  options 选项文字（分值按顺序 1..n；PHQ/GAD 为 0..n-1）
+ *  questions: { t 题干, neg 是否负向题(需反转), dim 人格维度归属 }
+ *  scale: {min,max} 每题分值区间
+ *  levels: {min,max,label,color,advice} 总分分段
+ *  dims: 人格维度定义 {key,name,range}
+ * ===================================================================== */
+const SCALES = [
+  /* ---------- 经典临床量表 ---------- */
+  {
+    id:"phq9", name:"PHQ-9 抑郁筛查", category:"临床", tagline:"抑郁情绪快速自评（9 题）",
+    desc:"基于患者健康问卷抑郁模块，用于评估过去两周内的抑郁症状严重程度，是临床最常用的抑郁筛查工具之一。",
+    options:["完全不会","几天以内","一半以上天数","几乎每天"], scale:{min:0,max:3},
+    questions:[
+      {t:"做事时提不起劲或没有兴趣"},{t:"感到心情低落、沮丧或绝望"},
+      {t:"入睡困难、睡不安稳或睡眠过多"},{t:"感觉疲倦或没有活力"},
+      {t:"食欲不振或吃太多"},{t:"觉得自己很糟糕，或觉得自己很失败、让自己或家人失望"},
+      {t:"注意力难以集中（如看报纸、看电视时）"},{t:"动作或说话迟缓到别人可察觉，或相反地烦躁不安"},
+      {t:"有不如死掉或用某种方式伤害自己的念头"}
+    ],
+    levels:[
+      {min:0,max:4,label:"无明显抑郁",color:"#30d158",advice:"当前情绪状态良好。保持规律作息、社交与运动，继续维护自己的情绪健康。"},
+      {min:5,max:9,label:"轻度抑郁",color:"#ff9f0a",advice:"存在轻度情绪困扰。建议多与信任的人倾诉，安排放松活动；若持续两周以上无改善，可寻求专业支持。"},
+      {min:10,max:14,label:"中度抑郁",color:"#ff6b35",advice:"中度情绪症状已影响日常功能。建议尽快预约心理咨询或精神科评估，获得针对性支持。"},
+      {min:15,max:19,label:"中重度抑郁",color:"#ff3b30",advice:"症状较为明显，建议尽早前往专业医疗机构就诊；在他人陪伴下就诊会更稳妥。"},
+      {min:20,max:27,label:"重度抑郁",color:"#c1121f",advice:"需要专业医疗干预，请尽快到精神心理科就诊；若有自伤念头，请立即联系身边可信任的人或心理援助热线。"}
+    ]
+  },
+  {
+    id:"gad7", name:"GAD-7 焦虑筛查", category:"临床", tagline:"焦虑程度快速自评（7 题）",
+    desc:"广泛性焦虑障碍筛查量表，评估过去两周内紧张、担忧、难以放松等焦虑症状的频率与强度。",
+    options:["完全不会","几天以内","一半以上天数","几乎每天"], scale:{min:0,max:3},
+    questions:[
+      {t:"感觉紧张、焦虑或急切"},{t:"不能停止或控制担忧"},
+      {t:"对各种各样的事情担忧过多"},{t:"难以放松下来"},
+      {t:"烦躁不安，难以静坐"},{t:"容易烦恼或易怒"},
+      {t:"感到害怕，仿佛会有可怕的事情发生"}
+    ],
+    levels:[
+      {min:0,max:4,label:"无明显焦虑",color:"#30d158",advice:"焦虑水平在正常范围内。继续保持平和的生活节奏与情绪调节习惯。"},
+      {min:5,max:9,label:"轻度焦虑",color:"#ff9f0a",advice:"存在轻度焦虑。尝试深呼吸、正念或规律运动，帮助自己放松；留意焦虑的触发情境。"},
+      {min:10,max:14,label:"中度焦虑",color:"#ff6b35",advice:"焦虑已对生活造成一定影响。建议咨询心理咨询师，学习系统的情绪管理方法。"},
+      {min:15,max:21,label:"重度焦虑",color:"#ff3b30",advice:"焦虑症状较重，请前往专业机构评估；必要时可在精神科医生指导下接受治疗。"}
+    ]
+  },
+  {
+    id:"sas", name:"SAS 焦虑自评量表", category:"临床", tagline:"焦虑主观感受评定（10 题精简版）",
+    desc:"焦虑自评量表（Self-Rating Anxiety Scale）精简版，评估最近一周内与焦虑相关的躯体与情绪体验。",
+    options:["没有或很少时间","小部分时间","相当多时间","绝大部分时间"], scale:{min:1,max:4},
+    questions:[
+      {t:"感到神经过敏、内心不安"},{t:"无缘无故地感到害怕"},
+      {t:"容易心烦意乱或感到惊恐"},{t:"感觉可能要发疯"},
+      {t:"手脚发抖打颤"},{t:"因为头痛、颈痛或背痛而苦恼"},
+      {t:"容易衰弱和疲乏"},{t:"呼吸感到困难"},
+      {t:"手脚麻木或刺痛"},{t:"心跳得很快"}
+    ],
+    levels:[
+      {min:10,max:19,label:"状态平稳",color:"#30d158",advice:"焦虑主观体验较轻，保持当前生活节奏即可。"},
+      {min:20,max:29,label:"轻度焦虑",color:"#ff9f0a",advice:"有轻度紧张反应，建议通过运动、倾诉和放松训练缓解。"},
+      {min:30,max:39,label:"中度焦虑",color:"#ff6b35",advice:"焦虑感受较明显，建议寻求心理咨询，梳理压力来源。"},
+      {min:40,max:40,label:"偏重焦虑",color:"#ff3b30",advice:"建议到专业心理机构进一步评估与干预。"}
+    ]
+  },
+  {
+    id:"sds", name:"SDS 抑郁自评量表", category:"临床", tagline:"抑郁主观感受评定（10 题精简版）",
+    desc:"抑郁自评量表（Self-Rating Depression Scale）精简版，评估最近一周抑郁心境、睡眠、食欲等主观状态，部分题为反向计分。",
+    options:["没有或很少时间","小部分时间","相当多时间","绝大部分时间"], scale:{min:1,max:4},
+    questions:[
+      {t:"感到情绪低落、郁闷"},{t:"觉得早晨心情最好",neg:true},
+      {t:"一阵阵地想哭或觉得想哭"},{t:"晚上睡眠不好"},
+      {t:"吃饭时胃口很好",neg:true},{t:"体重在下降"},
+      {t:"对异性仍有兴趣",neg:true},{t:"感到自己活得很失败"},
+      {t:"容易感到疲倦"},{t:"对未来抱有希望",neg:true}
+    ],
+    levels:[
+      {min:10,max:19,label:"状态平稳",color:"#30d158",advice:"抑郁倾向较低，继续保持积极的生活状态。"},
+      {min:20,max:29,label:"轻度抑郁倾向",color:"#ff9f0a",advice:"存在轻度低落情绪，多参与社交与兴趣活动，注意自我照顾。"},
+      {min:30,max:39,label:"中度抑郁倾向",color:"#ff6b35",advice:"建议寻求专业心理咨询，评估是否需要进一步干预。"},
+      {min:40,max:40,label:"偏重抑郁倾向",color:"#ff3b30",advice:"请尽快到精神心理科就诊评估，获得专业支持。"}
+    ]
+  },
+  {
+    id:"pss10", name:"PSS-10 知觉压力量表", category:"临床", tagline:"近期生活压力感受（10 题）",
+    desc:"感知压力量表（Perceived Stress Scale），评估过去一个月内生活中不可控、超负荷与紧张感的总体程度。",
+    options:["从不","偶尔","有时","经常","非常频繁"], scale:{min:0,max:4},
+    questions:[
+      {t:"因为一些意料之外的事情发生而感到心烦"},{t:"感到无法控制生活中重要的事情"},
+      {t:"感到紧张和压力"},{t:"对自己处理个人问题的能力有信心",neg:true},
+      {t:"感到事情正按自己的预期发展",neg:true},{t:"发现自己无法应付所有必须做的事情"},
+      {t:"能够控制生活中令人恼火的事情",neg:true},{t:"感到自己处于掌控之中",neg:true},
+      {t:"因为一些无法控制的事情而生气"},{t:"感到困难堆积如山，难以克服"}
+    ],
+    levels:[
+      {min:0,max:13,label:"低压力",color:"#30d158",advice:"当前压力水平可控，继续平衡工作与休息。"},
+      {min:14,max:26,label:"中等压力",color:"#ff9f0a",advice:"承受着一定压力，建议拆解任务、留出休息与缓冲时间。"},
+      {min:27,max:40,label:"高压力",color:"#ff3b30",advice:"压力过载，建议优先减负并寻求社会支持，必要时做心理疏导。"}
+    ]
+  },
+
+  /* ---------- 情绪与关系量表 ---------- */
+  {
+    id:"ucla", name:"UCLA 孤独感量表", category:"情绪关系", tagline:"社交联结与孤独感受（10 题）",
+    desc:"加州大学洛杉矶分校孤独感量表，评估个体在社会联结、陪伴感与被接纳体验上的主观孤独程度。",
+    options:["从不","很少","有时","一直"], scale:{min:1,max:4},
+    questions:[
+      {t:"感到与人疏远"},{t:"缺少陪伴"},
+      {t:"愿意向身边的人敞开心扉",neg:true},{t:"感到和周围的人合不来"},
+      {t:"感到自己是社交圈子的一部分",neg:true},{t:"与身边的人有很多共同点",neg:true},
+      {t:"不再亲近任何人"},{t:"身边的人虽然在，却并不真正理解自己"},
+      {t:"感到自己被孤立"},{t:"需要陪伴时找不到人"}
+    ],
+    levels:[
+      {min:10,max:19,label:"低孤独感",color:"#30d158",advice:"社会联结良好，与他人有稳定的情感支持。"},
+      {min:20,max:29,label:"中等孤独感",color:"#ff9f0a",advice:"偶尔感到孤单，可主动维护老朋友、参与兴趣社群。"},
+      {min:30,max:40,label:"高孤独感",color:"#ff3b30",advice:"长期独处带来较明显的孤独，建议循序渐进拓展社交，必要时寻求心理咨询。"}
+    ]
+  },
+  {
+    id:"rosenberg", name:"Rosenberg 自尊量表", category:"情绪关系", tagline:"自我价值与自我接纳（10 题）",
+    desc:"罗森伯格自尊量表，评估个体对自己整体持有的正面或负面评价，反映自我接纳与自我价值感。",
+    options:["非常不符合","不符合","符合","非常符合"], scale:{min:1,max:4},
+    questions:[
+      {t:"总体上，我对自己是满意的"},{t:"有时会觉得自己一无是处",neg:true},
+      {t:"觉得自己有不少优点"},{t:"能把事情做得和大多数人一样好"},
+      {t:"觉得自己没什么值得骄傲的地方",neg:true},{t:"有时觉得自己很没用",neg:true},
+      {t:"觉得自己与他人同样有价值"},{t:"希望能更尊重自己一些",neg:true},
+      {t:"对自己持消极态度",neg:true},{t:"对自己整体是有信心的"}
+    ],
+    levels:[
+      {min:10,max:19,label:"低自尊",color:"#ff3b30",advice:"自我接纳度偏低，建议关注自己的努力与长处，必要时通过心理咨询重建自信。"},
+      {min:20,max:29,label:"中等自尊",color:"#ff9f0a",advice:"自我价值感尚可，注意在挫折中不要全盘否定自己。"},
+      {min:30,max:40,label:"高自尊",color:"#30d158",advice:"自我接纳与价值感健康，继续保持客观看待自己的习惯。"}
+    ]
+  },
+  {
+    id:"sasocial", name:"社交焦虑量表", category:"情绪关系", tagline:"人际场合紧张与回避（10 题）",
+    desc:"评估在社交与被评价场合中，个体感到紧张、害怕出丑以及主动回避社交的倾向程度。",
+    options:["很不符合","较不符合","较符合","很符合"], scale:{min:1,max:4},
+    questions:[
+      {t:"在陌生人面前容易紧张"},{t:"害怕在别人面前说话或表现"},
+      {t:"担心自己显得笨拙或可笑"},{t:"社交之后常反复回想自己哪里表现不好"},
+      {t:"尽量避免参加聚会或集体活动"},{t:"被人注视时会感到不自在"},
+      {t:"害怕给别人留下不好的印象"},{t:"与不熟的人交谈感到困难"},
+      {t:"在群体中常常不敢表达想法"},{t:"因为社交焦虑而错过机会"}
+    ],
+    levels:[
+      {min:10,max:19,label:"低社交焦虑",color:"#30d158",advice:"在社交场合较为自在，人际适应良好。"},
+      {min:20,max:29,label:"中等社交焦虑",color:"#ff9f0a",advice:"在部分场合会紧张，可通过渐进式暴露与社交练习提升从容度。"},
+      {min:30,max:40,label:"高社交焦虑",color:"#ff3b30",advice:"社交焦虑已影响生活选择，建议寻求认知行为方向的专业心理咨询。"}
+    ]
+  },
+  {
+    id:"erq", name:"亲密关系体验量表", category:"情绪关系", tagline:"依恋模式与亲密关系（12 题）",
+    desc:"从回避与焦虑两个维度评估成人在亲密关系中的依恋倾向：是否害怕被抛弃、是否担心与伴侣过于亲近。",
+    options:["非常不同意","不同意","中立","同意","非常同意"], scale:{min:1,max:5},
+    questions:[
+      {t:"担心伴侣不够在乎自己",dim:"焦虑"},{t:"想和伴侣靠得太近时对方会退缩"},
+      {t:"担心被抛弃",dim:"焦虑"},{t:"向伴侣倾诉内心感受时感到自在",dim:"回避"},
+      {t:"不喜欢与伴侣过度亲密",dim:"回避"},{t:"依赖伴侣会让我感到不安",dim:"回避"},
+      {t:"伴侣想更亲近时我会想后退",dim:"回避"},{t:"经常担心伴侣会离开我",dim:"焦虑"},
+      {t:"与伴侣分享想法对我来说很容易",dim:"回避"},{t:"我习惯遇事自己扛，很少求助伴侣",dim:"回避"},
+      {t:"吵架后会反复害怕关系结束",dim:"焦虑"},{t:"我觉得自己容易在关系中受伤",dim:"焦虑"}
+    ],
+    levels:[
+      {min:12,max:23,label:"安全型倾向",color:"#30d158",advice:"在亲密关系中既能亲近也能独立，依恋状态较安全。"},
+      {min:24,max:35,label:"倾向焦虑/回避",color:"#ff9f0a",advice:"在关系中存在一定的不安或退缩，可与伴侣坦诚沟通，增进彼此理解。"},
+      {min:36,max:60,label:"依恋困扰明显",color:"#ff3b30",advice:"关系中的焦虑或回避较突出，建议结合亲密关系咨询进一步探索。"}
+    ]
+  },
+  {
+    id:"swb", name:"主观幸福感量表", category:"情绪关系", tagline:"整体生活满意度（8 题）",
+    desc:"评估个体对自己生活整体质量、积极情绪与意义感的主观评价，反映总体幸福感水平。",
+    options:["非常不同意","不同意","有点不同意","中立","有点同意","同意","非常同意"], scale:{min:1,max:7},
+    questions:[
+      {t:"我的生活总体接近理想状态"},{t:"对自己的生活感到满意"},
+      {t:"生活中有很多值得感恩的事"},{t:"多数日子里心情是愉快的"},
+      {t:"觉得自己所做的事情是有意义的"},{t:"很少感到孤独或空虚"},
+      {t:"对未来抱有积极的期待"},{t:"与身边人的关系让我感到温暖"}
+    ],
+    levels:[
+      {min:8,max:24,label:"幸福感偏低",color:"#ff3b30",advice:"对生活满意度不高，建议从微小的可控改变入手，必要时寻求心理支持。"},
+      {min:25,max:40,label:"中等幸福感",color:"#ff9f0a",advice:"总体尚可，部分方面仍有提升空间，可关注能带来愉悦与意义的活动。"},
+      {min:41,max:56,label:"幸福感较高",color:"#30d158",advice:"主观幸福感良好，继续维护滋养自己的人与事。"}
+    ]
+  },
+
+  /* ---------- 人格 / 性格量表 ---------- */
+  {
+    id:"bigfive", name:"大五人格量表（简化）", category:"人格", tagline:"五维性格画像（15 题）",
+    desc:"基于大五人格模型（OCEAN），从开放性、尽责性、外倾性、宜人性、神经质五个维度刻画性格倾向。",
+    options:["非常不同意","不太同意","中立","比较同意","非常同意"], scale:{min:1,max:5},
+    dims:[
+      {key:"开放性",range:"好奇、想象、求新",max:15},
+      {key:"尽责性",range:"自律、有条理、负责任",max:15},
+      {key:"外倾性",range:"外向、热情、社交主动",max:15},
+      {key:"宜人性",range:"友善、合作、信任他人",max:15},
+      {key:"神经质",range:"情绪敏感、易焦虑担忧",max:15}
+    ],
+    questions:[
+      {t:"喜欢接触新鲜事物和新想法",dim:"开放性"},{t:"想象力丰富，常做长远设想",dim:"开放性"},{t:"偏好熟悉的传统方式",dim:"开放性",neg:true},
+      {t:"做事有计划并能坚持完成",dim:"尽责性"},{t:"习惯把事情安排得井井有条",dim:"尽责性"},{t:"容易拖延或散漫",dim:"尽责性",neg:true},
+      {t:"在聚会中主动与人交谈",dim:"外倾性"},{t:"享受成为人群中的焦点",dim:"外倾性"},{t:"独处时更有精力",dim:"外倾性",neg:true},
+      {t:"乐于帮助和体谅他人",dim:"宜人性"},{t:"相信大多数人是善意的",dim:"宜人性"},{t:"容易与人争执",dim:"宜人性",neg:true},
+      {t:"情绪容易波动、感到焦虑",dim:"神经质"},{t:"经常感到压力或不安",dim:"神经质"},{t:"面对压力时心态平稳",dim:"神经质",neg:true}
+    ],
+    levels:[
+      {min:15,max:37,label:"五维综合画像",color:"#0071e3",advice:"各维度得分见下方画像，性格无绝对好坏，了解倾向有助于发挥优势、调适短板。"},
+      {min:38,max:75,label:"五维综合画像",color:"#0071e3",advice:"各维度得分见下方画像，性格无绝对好坏，了解倾向有助于发挥优势、调适短板。"}
+    ]
+  },
+  {
+    id:"mbti", name:"MBTI 性格倾向（简化）", category:"人格", tagline:"四类型偏好（16 题）",
+    desc:"基于迈尔斯类型指标简化版，从外向/内向、感觉/直觉、思考/情感、判断/知觉四个偏好维度给出倾向类型。",
+    options:["A","B"], scale:{min:0,max:1},
+    questions:[
+      {t:"聚会结束后，你通常：",A:"精力被消耗，想独处恢复",B:"感到兴奋，还想继续聊",dim:"EI",a:"I",b:"E"},
+      {t:"更让你投入的是：",A:"具体的事实与细节",B:"整体的概念与可能性",dim:"SN",a:"S",b:"N"},
+      {t:"做决定时，你更看重：",A:"逻辑与客观规则",B:"人的感受与关系",dim:"TF",a:"T",b:"F"},
+      {t:"你的日常安排更偏向：",A:"提前计划、按计划执行",B:"灵活随性、随机应变",dim:"JP",a:"J",b:"P"},
+      {t:"在群体中，你通常：",A:"多倾听、少主动发言",B:"主动表达、带动气氛",dim:"EI",a:"I",b:"E"},
+      {t:"学习新东西时，你更关注：",A:"可落地的操作步骤",B:"背后的原理与联想",dim:"SN",a:"S",b:"N"},
+      {t:"朋友遇到困扰，你先：",A:"帮他分析问题怎么解决",B:"先安抚他的情绪",dim:"TF",a:"T",b:"F"},
+      {t:"出行前，你习惯：",A:"做好攻略和清单",B:"走到哪算哪",dim:"JP",a:"J",b:"P"},
+      {t:"长时间社交后，你：",A:"需要独处时间充电",B:"和人在一起更有精神",dim:"EI",a:"I",b:"E"},
+      {t:"你更欣赏：",A:"务实、踏实的人",B:"有创意、有远见的人",dim:"SN",a:"S",b:"N"},
+      {t:"评价一件事对错时，你更倾向：",A:"依据标准与公平",B:"顾及是否伤害到人",dim:"TF",a:"T",b:"F"},
+      {t:"对于任务截止，你：",A:"尽早完成，避免拖沓",B:"临近截止时再冲刺",dim:"JP",a:"J",b:"P"},
+      {t:"遇到陌生人，你：",A:"等待对方先开口",B:"主动搭话",dim:"EI",a:"I",b:"E"},
+      {t:"回忆一件事，你更容易记住：",A:"发生的具体经过",B:"当时的整体印象",dim:"SN",a:"S",b:"N"},
+      {t:"团队意见分歧时，你更：",A:"坚持有理有据的一方",B:"维护气氛与成员感受",dim:"TF",a:"T",b:"F"},
+      {t:"面对突发变化，你：",A:"希望尽快稳定下来",B:"觉得变化很有意思",dim:"JP",a:"J",b:"P"}
+    ],
+    levels:[
+      {min:0,max:16,label:"性格倾向",color:"#af52de",advice:"以下为四个维度的偏好组合，类型仅作自我了解参考，不代表能力上限。"}
+    ]
+  },
+
+  /* ---------- 精神专科量表（自评简化版，不替代医师面诊评定） ---------- */
+  {
+    id:"hamd", name:"HAMD 抑郁他评（简化）", category:"精神专科", tagline:"抑郁症状严重度筛查（10 题）",
+    desc:"参考汉密尔顿抑郁量表（HAMD-17）精简为自评条目，评估情绪、兴趣、睡眠、食欲、自责与精力等抑郁症状的严重程度。",
+    options:["无症状","轻度","中度","重度"], scale:{min:0,max:3},
+    questions:[
+      {t:"抑郁情绪（感到难过、悲伤、无望）"},{t:"对以往感兴趣的事明显丧失兴趣"},
+      {t:"睡眠入睡困难或早醒"},{t:"食欲下降或进食明显减少"},
+      {t:"自责、自罪或觉得自己拖累他人"},{t:"精力不足、容易疲倦"},
+      {t:"活动与言语减少，反应变慢"},{t:"对未来感到悲观"},
+      {t:"身体不适（头痛、躯体疼痛等）"},{t:"出现伤害自己的念头"}
+    ],
+    levels:[
+      {min:0,max:7,label:"无明显抑郁",color:"#30d158",advice:"抑郁症状很轻，保持规律作息与情绪疏导即可。"},
+      {min:8,max:13,label:"轻度抑郁",color:"#ff9f0a",advice:"存在轻度抑郁症状，建议多倾诉、安排放松活动，持续不缓解可寻求咨询。"},
+      {min:14,max:18,label:"中度抑郁",color:"#ff6b35",advice:"症状已影响日常功能，建议预约心理或精神科评估。"},
+      {min:19,max:22,label:"中重度抑郁",color:"#ff3b30",advice:"症状较为明显，建议尽早到专业医疗机构就诊。"},
+      {min:23,max:30,label:"重度抑郁",color:"#c1121f",advice:"需要专业医疗干预，请尽快就诊；若有自伤念头，请立即联系可信任的人或心理援助热线。"}
+    ]
+  },
+  {
+    id:"hama", name:"HAMA 焦虑他评（简化）", category:"精神专科", tagline:"焦虑症状严重度筛查（10 题）",
+    desc:"参考汉密尔顿焦虑量表（HAMA）精简为自评条目，评估精神性焦虑与躯体性焦虑的症状表现。",
+    options:["无症状","轻度","中度","重度"], scale:{min:0,max:3},
+    questions:[
+      {t:"紧张、担心、易烦躁"},{t:"感到害怕或有不祥预感"},
+      {t:"焦虑情绪难以控制"},{t:"失眠或睡不踏实"},
+      {t:"心慌、心跳加快"},{t:"头痛、肌肉紧张或震颤"},
+      {t:"出汗、手抖、胃部不适"},{t:"头晕或窒息感"},
+      {t:"注意力难以集中"},{t:"回避让自己焦虑的场景"}
+    ],
+    levels:[
+      {min:0,max:6,label:"无明显焦虑",color:"#30d158",advice:"焦虑症状在正常范围内。"},
+      {min:7,max:13,label:"轻度焦虑",color:"#ff9f0a",advice:"存在轻度焦虑，可通过放松训练、运动缓解。"},
+      {min:14,max:20,label:"中度焦虑",color:"#ff6b35",advice:"焦虑症状较明显，建议寻求专业评估与情绪管理指导。"},
+      {min:21,max:30,label:"明显焦虑",color:"#ff3b30",advice:"焦虑症状较重，请前往精神心理科进一步检查。"}
+    ]
+  },
+  {
+    id:"ybocs", name:"Y-BOCS 强迫量表（简化）", category:"精神专科", tagline:"强迫思维与行为（10 题）",
+    desc:"参考耶鲁-布朗强迫量表，评估强迫思维（闯入性念头、冲动）与强迫行为（反复检查、清洗、计数等）的频率与困扰程度。",
+    options:["无","轻微","中度","较重","极重"], scale:{min:0,max:4},
+    questions:[
+      {t:"反复出现难以摆脱的念头或冲动"},{t:"闯入性想法占用大量时间"},
+      {t:"强迫思维带来明显痛苦"},{t:"试图抵抗但难以赶走这些念头"},
+      {t:"反复检查（门锁、开关、物品等）"},{t:"反复清洗、计数或排序"},
+      {t:"强迫行为占用大量时间"},{t:"不做这些行为就感到不安或灾难将至"},
+      {t:"强迫行为影响学习、工作或人际"},{t:"想控制却难以停止这些行为"}
+    ],
+    levels:[
+      {min:0,max:7,label:"亚临床范围",color:"#30d158",advice:"强迫倾向很轻，留意压力状态即可。"},
+      {min:8,max:15,label:"轻度强迫倾向",color:"#ff9f0a",advice:"存在一定重复思维或行为，建议记录触发情境，必要时咨询。"},
+      {min:16,max:23,label:"中度强迫倾向",color:"#ff6b35",advice:"症状已带来困扰，建议到专业机构评估是否为强迫症。"},
+      {min:24,max:32,label:"重度强迫倾向",color:"#ff3b30",advice:"强烈建议精神心理科就诊，可结合认知行为治疗与药物评估。"},
+      {min:33,max:40,label:"极重强迫倾向",color:"#c1121f",advice:"功能受损明显，请尽快专业就医。"}
+    ]
+  },
+  {
+    id:"psqi", name:"PSQI 睡眠质量指数（简化）", category:"精神专科", tagline:"近一月睡眠状况（8 题）",
+    desc:"参考匹兹堡睡眠质量指数，评估入睡时间、睡眠时长、睡眠质量、易醒与白天精力等睡眠相关情况。",
+    options:["近一月没有","偶尔发生","有时发生","经常发生"], scale:{min:0,max:3},
+    questions:[
+      {t:"入睡超过半小时仍睡不着"},{t:"夜间容易醒来或早醒"},
+      {t:"睡眠质量差、睡得不解乏"},{t:"每晚实际睡眠时间不足 6 小时"},
+      {t:"因打鼾、疼痛或不适影响睡眠"},{t:"白天感到困倦、注意力下降"},
+      {t:"需要借助药物或酒精才能入睡"},{t:"对自己的睡眠状况感到不满"}
+    ],
+    levels:[
+      {min:0,max:7,label:"睡眠良好",color:"#30d158",advice:"睡眠状况总体不错，保持规律作息。"},
+      {min:8,max:11,label:"睡眠一般",color:"#ff9f0a",advice:"存在部分睡眠困扰，可固定作息、减少睡前屏幕时间。"},
+      {min:12,max:16,label:"睡眠较差",color:"#ff6b35",advice:"睡眠问题较明显，建议梳理影响因素，必要时就医评估。"},
+      {min:17,max:24,label:"睡眠很差",color:"#ff3b30",advice:"长期睡眠受损，请到睡眠门诊或精神心理科就诊。"}
+    ]
+  },
+  {
+    id:"iesr", name:"IES-R 创伤应激量表（简化）", category:"精神专科", tagline:"创伤后应激反应（10 题）",
+    desc:"参考事件影响量表（修订版），评估经历压力或创伤事件后出现的闯入回忆、回避与过度警觉等反应。",
+    options:["完全没有","轻微","中等","较重","严重"], scale:{min:0,max:4},
+    questions:[
+      {t:"事情突然在脑海里回放或做梦梦见"},{t:"尽量回避回忆那件事"},
+      {t:"感到麻木、与周围疏离"},{t:"容易受惊吓或警觉性很高"},
+      {t:"注意力难以集中"},{t:"易怒或情绪波动大"},
+      {t:"避开会想起那件事的人、地点或事物"},{t:"面对相关线索时感到强烈不适"},
+      {t:"对未来感到无望"},{t:"睡眠被相关回忆扰乱"}
+    ],
+    levels:[
+      {min:0,max:8,label:"无明显应激困扰",color:"#30d158",advice:"创伤相关反应很轻，注意自我照顾。"},
+      {min:9,max:25,label:"轻度应激反应",color:"#ff9f0a",advice:"存在一定闯入或回避反应，建议与信任的人交流并观察变化。"},
+      {min:26,max:33,label:"中度应激反应",color:"#ff6b35",advice:"反应较明显，建议寻求专业心理支持，评估是否为创伤后应激问题。"},
+      {min:34,max:40,label:"明显应激反应",color:"#ff3b30",advice:"反应较重，请尽快到精神心理科就诊。"}
+    ]
+  },
+  {
+    id:"eat26", name:"EAT-26 进食障碍筛查（简化）", category:"精神专科", tagline:"饮食与体重担忧（10 题）",
+    desc:"参考进食态度量表（EAT-26），评估对体重、体形的过度关注，限制性进食、暴食与清泻等倾向。",
+    options:["从不","很少","偶尔","有时","经常","总是"], scale:{min:1,max:6},
+    questions:[
+      {t:"在意自己的体重与体形"},{t:"刻意控制进食量或节食"},
+      {t:"害怕发胖"},{t:"吃完后有自责或愧疚感"},
+      {t:"回避主食、肉类等高热量食物"},{t:"进食速度很慢或分量分得很细"},
+      {t:"有过失控大吃（暴食）的经历"},{t:"进食后催吐、过度运动或乱吃泻药"},
+      {t:"情绪低落与进食行为互相影响"},{t:"体重明显波动"}
+    ],
+    levels:[
+      {min:10,max:19,label:"低风险",color:"#30d158",advice:"饮食态度总体健康，保持均衡饮食。"},
+      {min:20,max:29,label:"需关注",color:"#ff9f0a",advice:"对体重体形关注偏多，建议学习健康饮食观念，必要时咨询。"},
+      {min:30,max:60,label:"高风险倾向",color:"#ff3b30",advice:"存在明显进食困扰，建议尽早到临床心理科或进食障碍专科评估。"}
+    ]
+  },
+  {
+    id:"auditc", name:"AUDIT-C 酒精风险筛查", category:"精神专科", tagline:"饮酒频率与风险（3 题）",
+    desc:"参考 AUDIT-C 酒精使用障碍筛查问卷，评估饮酒频率、单次酒量与暴饮情况，提示酒精相关风险。",
+    options:["从不","每月一次或更少","每月 2-4 次","每周 2-3 次","每周 4 次以上"], scale:{min:0,max:4},
+    questions:[
+      {t:"你饮酒（含啤酒、红酒、白酒等）的频率"},{t:"一次典型场合喝下的酒量"},
+      {t:"一次喝到 6 杯及以上（暴饮）的频率"}
+    ],
+    levels:[
+      {min:0,max:3,label:"低风险 / 不饮酒",color:"#30d158",advice:"饮酒风险低，未成年人不建议饮酒。"},
+      {min:4,max:7,label:"中风险",color:"#ff9f0a",advice:"饮酒量或频率偏高，建议控制并留意身体与情绪反应。"},
+      {min:8,max:12,label:"高风险",color:"#ff3b30",advice:"酒精相关风险较高，建议到专业机构评估是否存在酒精依赖。"}
+    ]
+  },
+  {
+    id:"mbi", name:"MBI 职业倦怠量表（简化）", category:"精神专科", tagline:"情绪耗竭与倦怠（10 题）",
+    desc:"参考马斯拉奇倦怠量表，评估情绪耗竭、去人格化（冷漠疏离）与个人成就感下降等倦怠表现。",
+    options:["从不","一年几次","每月一次","每月几次","每周一次","每周几次","每天"], scale:{min:0,max:6},
+    questions:[
+      {t:"下班后感到精力被掏空"},{t:"面对学习/工作任务觉得提不起劲"},
+      {t:"对身边的人变得冷漠、没耐心"},{t:"怀疑自己做的事是否有意义"},
+      {t:"容易烦躁、发脾气"},{t:"觉得自己在硬撑"},
+      {t:"成就感比以前明显下降"},{t:"休息后仍无法恢复"},
+      {t:"想逃避学习、工作或社交"},{t:"身体出现疲劳、失眠等倦怠反应"}
+    ],
+    levels:[
+      {min:0,max:19,label:"低倦怠",color:"#30d158",advice:"状态尚可，注意劳逸结合。"},
+      {min:20,max:34,label:"中度倦怠",color:"#ff9f0a",advice:"出现一定耗竭感，建议调整节奏、争取支持与休息。"},
+      {min:35,max:60,label:"高倦怠",color:"#ff3b30",advice:"倦怠程度较重，建议系统减负并寻求心理或专业支持。"}
+    ]
+  },
+  {
+    id:"ymrs", name:"YMRS 轻躁狂/躁狂倾向（简化）", category:"精神专科", tagline:"情绪高涨与冲动（8 题）",
+    desc:"参考杨氏躁狂量表，评估情绪高涨/易激惹、精力增加、话多、睡眠需求减少与冲动等躁狂相关表现。",
+    options:["无","轻微","中度","明显","严重"], scale:{min:0,max:4},
+    questions:[
+      {t:"情绪异常高涨或过于兴奋"},{t:"易怒、容易被激怒"},
+      {t:"话变多、停不下来"},{t:"精力旺盛、睡眠需求明显减少"},
+      {t:"想法变多、思维跳跃"},{t:"自我评价过高或夸大"},
+      {t:"参与冲动、冒险或不计后果的活动"},{t:"注意力容易被无关事物吸引"}
+    ],
+    levels:[
+      {min:0,max:5,label:"正常范围",color:"#30d158",advice:"无明显躁狂相关表现。"},
+      {min:6,max:12,label:"轻躁狂倾向",color:"#ff9f0a",advice:"存在轻度高涨或易激惹，建议记录情绪与睡眠变化。"},
+      {min:13,max:20,label:"中度躁狂倾向",color:"#ff6b35",advice:"症状较明显，建议到精神心理科评估情绪障碍。"},
+      {min:21,max:32,label:"明显躁狂倾向",color:"#ff3b30",advice:"请尽快精神科就诊，排查双相情感障碍。"}
+    ]
+  },
+  {
+    id:"bss", name:"自杀风险筛查量表（简化）", category:"精神专科", tagline:"自我伤害念头评估（8 题）",
+    desc:"参考贝克自杀意念量表，评估近期对生死的想法、消极期待与自我伤害念头。仅作风险筛查，不能替代专业评估。",
+    options:["没有","偶尔","有时","经常"], scale:{min:0,max:3},
+    questions:[
+      {t:"觉得活着没什么意思"},{t:"希望自己消失或不再醒来"},
+      {t:"考虑过离开人世"},{t:"觉得自己是他人的负担"},
+      {t:"对未来不抱希望"},{t:"出现过伤害自己的想法"},
+      {t:"觉得如果不在了别人会更好"},{t:"近期情绪低落到难以承受"}
+    ],
+    levels:[
+      {min:0,max:4,label:"低风险",color:"#30d158",advice:"目前无明显消极意念，保持与他人的情感联结。"},
+      {min:5,max:10,label:"需关注",color:"#ff9f0a",advice:"存在消极想法，请尽快向信任的家人、朋友或心理老师倾诉，必要时寻求咨询。"},
+      {min:11,max:24,label:"高风险",color:"#ff3b30",advice:"请立即联系身边可信任的人陪伴，前往精神心理科或拨打心理援助热线；不要独处，不要做出伤害自己的行为。"}
+    ]
+  },
+  {
+    id:"panss", name:"PANSS 精神病性症状筛查（简化）", category:"精神专科", tagline:"阳性与阴性症状（10 题）",
+    desc:"参考阳性与阴性症状量表精简条目，评估幻觉、妄想、思维紊乱、情感淡漠、社交退缩等表现，供面诊前初步了解。",
+    options:["1 无","2 很轻","3 轻度","4 中度","5 偏重","6 重","7 极重"], scale:{min:1,max:7},
+    questions:[
+      {t:"听到别人听不到的声音或看到别人看不到的事物"},{t:"持有不符合现实的多疑或坚信"},
+      {t:"言语、思维跳跃或逻辑混乱"},{t:"情感平淡、面部表情减少"},
+      {t:"不愿与人交往、社交退缩"},{t:"动作减少、生活懒散"},
+      {t:"注意力涣散、难以交流"},{t:"情绪反应与处境不协调"},
+      {t:"行为或想法显得奇特"},{t:"自知力不足、否认自身异常"}
+    ],
+    levels:[
+      {min:10,max:25,label:"无明显阳性/阴性症状",color:"#30d158",advice:"未提示明显精神病性症状。"},
+      {min:26,max:40,label:"轻度表现",color:"#ff9f0a",advice:"存在部分轻微表现，建议结合实际观察，必要时面诊。"},
+      {min:41,max:55,label:"中度表现",color:"#ff6b35",advice:"建议到精神科做进一步面诊评估。"},
+      {min:56,max:70,label:"偏重表现",color:"#ff3b30",advice:"请尽快陪同前往精神专科就诊，由专业医师判断。"}
+    ]
+  },
+  {
+    id:"staxi", name:"愤怒与易怒量表（简化）", category:"精神专科", tagline:"情绪易怒与冲动（8 题）",
+    desc:"评估愤怒情绪的主观体验、易怒程度与情绪表达倾向，帮助了解自己的情绪控制状态。",
+    options:["很不符合","较不符合","较符合","很符合"], scale:{min:1,max:4},
+    questions:[
+      {t:"容易因为小事发脾气"},{t:"感到心里憋着一股火"},
+      {t:"被人打断或催促时容易不耐烦"},{t:"生气时说话冲或想摔东西"},
+      {t:"情绪来得快、难以平复"},{t:"对家人或亲近的人更容易发火"},
+      {t:"事后常后悔自己的脾气"},{t:"紧张或疲劳时更容易发怒"}
+    ],
+    levels:[
+      {min:8,max:13,label:"低易怒",color:"#30d158",advice:"情绪控制总体平稳。"},
+      {min:14,max:20,label:"中等易怒",color:"#ff9f0a",advice:"存在一定情绪冲动，建议学习暂停与表达技巧。"},
+      {min:21,max:32,label:"高易怒",color:"#ff3b30",advice:"愤怒感受较强，建议结合压力管理或心理咨询调整。"}
+    ]
+  },
+
+  /* ---------- 专业临床 / 双相筛查量表 ---------- */
+  {
+    id:"scl90", name:"SCL-90 症状自评量表", category:"精神专科", tagline:"心理症状自评（90 题）",
+    desc:"症状自评量表（SCL-90），共 90 题，按从无、很轻、中等、偏重、严重五档自评；覆盖躯体化、强迫、人际敏感、抑郁、焦虑、敌对、恐怖、偏执、精神病性及睡眠饮食十个因子。总分≥160 或任一因子偏高提示需进一步检查；本量表仅作筛查，不替代专业诊断。",
+    options:["从无","很轻","中等","偏重","严重"], scale:{min:1,max:5},
+    dims:[
+      {key:"躯体化",range:"躯体不适与植物神经症状",max:60},
+      {key:"强迫症状",range:"重复思维与行为",max:50},
+      {key:"人际敏感",range:"自卑感与人际不自在",max:45},
+      {key:"抑郁",range:"情绪低落、兴趣减退",max:65},
+      {key:"焦虑",range:"紧张担忧与躯体焦虑",max:50},
+      {key:"敌对",range:"易怒、争执与冲动",max:30},
+      {key:"恐怖",range:"场景恐惧与回避",max:35},
+      {key:"偏执",range:"多疑、戒备与妄想倾向",max:30},
+      {key:"精神病性",range:"幻觉、思维紊乱等",max:50},
+      {key:"睡眠饮食",range:"睡眠与食欲问题",max:35}
+    ],
+    questions:[
+      {t:"头痛",dim:"躯体化"},
+      {t:"神经过敏，心中不踏实",dim:"焦虑"},
+      {t:"头脑中有不必要的想法或字句盘旋",dim:"强迫症状"},
+      {t:"头昏或昏倒",dim:"躯体化"},
+      {t:"对异性的兴趣减退",dim:"抑郁"},
+      {t:"对旁人责备求全",dim:"人际敏感"},
+      {t:"感到别人能控制你的思想",dim:"精神病性"},
+      {t:"责怪别人制造麻烦",dim:"偏执"},
+      {t:"忘性大",dim:"强迫症状"},
+      {t:"担心自己的衣饰整齐及仪态的端正",dim:"强迫症状"},
+      {t:"容易烦恼和激动",dim:"敌对"},
+      {t:"胸痛",dim:"躯体化"},
+      {t:"害怕空旷的场所或街道",dim:"恐怖"},
+      {t:"感到自己的精力下降，活动减慢",dim:"抑郁"},
+      {t:"想结束自己的生命",dim:"抑郁"},
+      {t:"听到旁人听不到的声音",dim:"精神病性"},
+      {t:"发抖",dim:"焦虑"},
+      {t:"感到大多数人都不可信任",dim:"偏执"},
+      {t:"胃口不好",dim:"睡眠饮食"},
+      {t:"容易哭泣",dim:"抑郁"},
+      {t:"同异性相处时感到害羞不自在",dim:"人际敏感"},
+      {t:"感到受骗，中了圈套或有人想抓住你",dim:"抑郁"},
+      {t:"无缘无故地突然感到害怕",dim:"焦虑"},
+      {t:"自己不能控制地大发脾气",dim:"敌对"},
+      {t:"怕单独出门",dim:"恐怖"},
+      {t:"经常责怪自己",dim:"抑郁"},
+      {t:"腰痛",dim:"躯体化"},
+      {t:"感到难以完成任务",dim:"强迫症状"},
+      {t:"感到孤独",dim:"抑郁"},
+      {t:"感到苦闷",dim:"抑郁"},
+      {t:"过分担忧",dim:"抑郁"},
+      {t:"对事物不感兴趣",dim:"抑郁"},
+      {t:"感到害怕",dim:"焦虑"},
+      {t:"你的感情容易受到伤害",dim:"人际敏感"},
+      {t:"旁人能知道你的私下想法",dim:"精神病性"},
+      {t:"感到别人不理解你、不同情你",dim:"人际敏感"},
+      {t:"感到人们对你不友好，不喜欢你",dim:"人际敏感"},
+      {t:"做事必须做得很慢以保证做得正确",dim:"强迫症状"},
+      {t:"心跳得很厉害",dim:"焦虑"},
+      {t:"恶心或胃部不舒服",dim:"躯体化"},
+      {t:"感到比不上他人",dim:"人际敏感"},
+      {t:"肌肉酸痛",dim:"躯体化"},
+      {t:"感到有人在监视你、谈论你",dim:"偏执"},
+      {t:"难以入睡",dim:"睡眠饮食"},
+      {t:"做事必须反复检查",dim:"强迫症状"},
+      {t:"难以作出决定",dim:"强迫症状"},
+      {t:"怕乘电车、公共汽车、地铁或火车",dim:"恐怖"},
+      {t:"呼吸有困难",dim:"躯体化"},
+      {t:"一阵阵发冷或发热",dim:"躯体化"},
+      {t:"因为感到害怕而避开某些东西、场合或活动",dim:"恐怖"},
+      {t:"脑子变空了",dim:"强迫症状"},
+      {t:"身体发麻或刺痛",dim:"躯体化"},
+      {t:"喉咙有梗塞感",dim:"躯体化"},
+      {t:"感到前途没有希望",dim:"抑郁"},
+      {t:"不能集中注意力",dim:"强迫症状"},
+      {t:"感到身体的某一部分软弱无力",dim:"躯体化"},
+      {t:"感到紧张或容易紧张",dim:"焦虑"},
+      {t:"感到手或脚发重",dim:"躯体化"},
+      {t:"想到死亡的事",dim:"睡眠饮食"},
+      {t:"吃得太多",dim:"睡眠饮食"},
+      {t:"当别人看着你或谈论你时感到不自在",dim:"人际敏感"},
+      {t:"有一些不属于你自己的想法",dim:"精神病性"},
+      {t:"有想打人或伤害他人的冲动",dim:"敌对"},
+      {t:"醒得太早",dim:"睡眠饮食"},
+      {t:"必须反复洗手、点数或触摸某些东西",dim:"强迫症状"},
+      {t:"睡得不稳不深",dim:"睡眠饮食"},
+      {t:"有想摔坏或破坏东西的冲动",dim:"敌对"},
+      {t:"有一些别人没有的想法或念头",dim:"偏执"},
+      {t:"感到对别人神经过敏",dim:"人际敏感"},
+      {t:"在商店或电影院等人多的地方感到不自在",dim:"恐怖"},
+      {t:"感到任何事情都很困难",dim:"抑郁"},
+      {t:"一阵阵恐惧或惊恐",dim:"焦虑"},
+      {t:"感到在公共场合吃东西很不舒服",dim:"人际敏感"},
+      {t:"经常与人争论",dim:"敌对"},
+      {t:"单独一人时神经很紧张",dim:"恐怖"},
+      {t:"别人对你的成绩没有作出恰当的评价",dim:"偏执"},
+      {t:"即使和别人在一起也感到孤单",dim:"精神病性"},
+      {t:"感到坐立不安心神不定",dim:"焦虑"},
+      {t:"感到自己没有什么价值",dim:"抑郁"},
+      {t:"感到熟悉的东西变成陌生或不像是真的",dim:"焦虑"},
+      {t:"大叫或摔东西",dim:"敌对"},
+      {t:"害怕会在公共场合昏倒",dim:"恐怖"},
+      {t:"感到别人想占你的便宜",dim:"偏执"},
+      {t:"为一些有关性的想法而很苦恼",dim:"精神病性"},
+      {t:"你认为应该因为自己的过错而受到惩罚",dim:"精神病性"},
+      {t:"感到要很快把事情做完",dim:"焦虑"},
+      {t:"感到自己的身体有严重问题",dim:"精神病性"},
+      {t:"从未感到和其他人很亲近",dim:"精神病性"},
+      {t:"感到自己有罪",dim:"睡眠饮食"},
+      {t:"感到自己的脑子有毛病",dim:"精神病性"}
+    ],
+    levels:[
+      {min:90,max:159,label:"无明显症状",color:"#30d158",advice:"各因子症状较轻，整体心理状态平稳，继续保持规律作息与情绪调节。"},
+      {min:160,max:215,label:"轻度症状困扰",color:"#ff9f0a",advice:"总分达到筛查关注区间，建议结合各因子得分梳理压力来源，持续不适可预约心理咨询。"},
+      {min:216,max:290,label:"中度症状困扰",color:"#ff6b35",advice:"部分因子症状较明显，建议到心理科或精神科进一步评估。"},
+      {min:291,max:450,label:"偏重症状困扰",color:"#ff3b30",advice:"症状负担较重，请尽快到精神心理科面诊，由医师结合各因子判断；若出现自伤念头，请立即联系可信任的人或心理援助热线。"}
+    ]
+  },
+  {
+    id:"bdi", name:"BDI-II 贝克抑郁量表", category:"精神专科", tagline:"抑郁严重度评定（21 题）",
+    desc:"参考贝克抑郁量表第二版（BDI-II），评估过去两周内情绪、消极期待、睡眠、食欲、精力、自责与自伤念头等抑郁症状的严重程度。",
+    options:["基本没有","轻度","中度","偏重"], scale:{min:0,max:3},
+    questions:[
+      {t:"悲伤、情绪低落"},{t:"对前途感到悲观"},
+      {t:"觉得自己失败、没有价值"},{t:"对以往喜欢的事失去兴趣"},
+      {t:"自责或感到内疚"},{t:"自我批评、苛责自己"},
+      {t:"出现伤害自己的念头"},{t:"哭泣或容易想哭"},
+      {t:"易激惹、烦躁"},{t:"睡眠困扰（失眠或嗜睡）"},
+      {t:"食欲下降或增加"},{t:"疲倦、精力不足"},
+      {t:"对自己的外貌失去在意"},{t:"集中注意力困难"},
+      {t:"做事提不起劲、行动迟缓"},{t:"对未来不抱希望"},
+      {t:"觉得自己是别人的负担"},{t:"性欲或愉悦感下降"},
+      {t:"身体不适但查不出明确原因"},{t:"决策时犹豫不决"},
+      {t:"生活质量整体变差"}
+    ],
+    levels:[
+      {min:0,max:13,label:"无或极轻抑郁",color:"#30d158",advice:"抑郁症状很轻，保持规律作息与情绪调节。"},
+      {min:14,max:19,label:"轻度抑郁",color:"#ff9f0a",advice:"存在轻度抑郁症状，建议倾诉、运动，持续两周以上无改善可寻求咨询。"},
+      {min:20,max:28,label:"中度抑郁",color:"#ff6b35",advice:"抑郁已明显影响日常，建议预约心理或精神科评估。"},
+      {min:29,max:63,label:"重度抑郁",color:"#c1121f",advice:"症状严重，请尽快精神心理科就诊；若有自伤念头，请立即联系可信任的人或心理援助热线。"}
+    ]
+  },
+  {
+    id:"sss", name:"躯体化症状筛查量表（简化）", category:"精神专科", tagline:"心身不适主诉评定（12 题）",
+    desc:"评估在情绪或压力影响下出现的各类躯体不适，如疼痛、心悸、胃肠不适、乏力等，提示是否存在躯体化倾向。",
+    options:["没有","偶尔","有时","经常"], scale:{min:1,max:4},
+    questions:[
+      {t:"头部、颈部或全身肌肉疼痛"},{t:"心慌、胸闷、心跳加快"},
+      {t:"胃部不适、腹胀或消化问题"},{t:"头晕、头昏或站立不稳"},
+      {t:"手脚发麻、刺痛或发凉"},{t:"容易疲劳、四肢乏力"},
+      {t:"喉咙发紧或有异物感"},{t:"皮肤瘙痒、发麻或异常感觉"},
+      {t:"呼吸不畅或叹气增多"},{t:"腰背酸痛或身体多处不适"},
+      {t:"症状在情绪紧张时加重"},{t:"反复就医检查却未发现明确器质性原因"}
+    ],
+    levels:[
+      {min:12,max:19,label:"轻微躯体不适",color:"#30d158",advice:"躯体症状较少，注意压力管理与作息即可。"},
+      {min:20,max:28,label:"中度躯体化倾向",color:"#ff9f0a",advice:"存在一定心身不适，建议结合情绪状态调节，必要时做心理评估。"},
+      {min:29,max:48,label:"明显躯体化倾向",color:"#ff3b30",advice:"躯体主诉较多，建议到临床心理科或心身医学科就诊，排查心身相关问题。"}
+    ]
+  },
+  {
+    id:"mdq", name:"MDQ 心境障碍问卷（双相筛查）", category:"精神专科", tagline:"双相谱系症状筛查（13 题）",
+    desc:"参考心境障碍问卷（MDQ），评估是否存在情绪高涨/易激惹、精力增加、话多、睡眠需求减少、冲动等双相谱系相关表现；阳性结果需由专科医师确诊。",
+    options:["否","是"], scale:{min:0,max:1},
+    questions:[
+      {t:"曾有一段时间情绪异常高涨或特别自信"},{t:"曾有一段时期比平时更容易发怒、与人争执"},
+      {t:"那段时间话比平时多、停不下来"},{t:"那段时间想法在脑子里转得很快"},
+      {t:"那段时间精力旺盛、不需要太多睡眠"},{t:"那段时间对很多事情突然产生兴趣"},
+      {t:"那段时间参与冒险或不计后果的活动"},{t:"那段时间工作、社交或家庭活动明显增多"},
+      {t:"那段时间花钱冲动、过度消费"},{t:"那段时间性行为或社交表现与平时不同"},
+      {t:"这些表现并非由酒精、药物引起"},{t:"这些表现曾给你或他人带来麻烦"},
+      {t:"身边的人曾指出你状态与平时不一样"}
+    ],
+    levels:[
+      {min:0,max:6,label:"筛查阴性",color:"#30d158",advice:"未提示明显双相谱系症状。"},
+      {min:7,max:13,label:"筛查阳性（需专科确诊）",color:"#ff3b30",advice:"存在较多心境高涨/易激惹相关表现，建议到精神科双相情感障碍专科面诊，由医师结合病程与检查确诊。"}
+    ]
+  },
+  {
+    id:"hcl32", name:"HCL-32 轻躁狂清单（简化）", category:"精神专科", tagline:"轻躁狂特质筛查（16 题）",
+    desc:"参考 32 项轻躁狂症状清单（HCL-32），评估精力、情绪、社交、思维与行为等方面的轻躁狂特质倾向，作为双相排查的辅助参考。",
+    options:["否","是"], scale:{min:0,max:1},
+    questions:[
+      {t:"我比平时更乐观自信"},{t:"我比平时更健谈"},
+      {t:"我思路更敏捷、点子更多"},{t:"我精力更充沛"},
+      {t:"我睡眠需求减少仍不觉得累"},{t:"我更愿意外出社交"},
+      {t:"我对异性更有兴趣或更主动"},{t:"我花钱更大方、冲动消费"},
+      {t:"我做事更有冲劲、目标感强"},{t:"我更容易感到烦躁或不耐烦"},
+      {t:"我活动量明显增加"},{t:"我思维跳跃、话题转换快"},
+      {t:"我喜欢尝试新鲜刺激的事物"},{t:"我比平时更风趣、爱开玩笑"},
+      {t:"这种状态有时会让身边人不适"},{t:"这种状态与平时的我确实不同"}
+    ],
+    levels:[
+      {min:0,max:13,label:"轻躁狂倾向不明显",color:"#30d158",advice:"轻躁狂相关特质较少。"},
+      {min:14,max:16,label:"提示轻躁狂倾向（需专科评估）",color:"#ff3b30",advice:"自评出较多轻躁狂特质，建议结合 MDQ 结果，到精神科进一步评估是否存在双相情感障碍。"}
+    ]
+  }
+];
+
+/* 题库分类索引 */
+const CATEGORIES = ["全部","临床","精神专科","人格","情绪关系"];
+function scaleById(id){ return SCALES.find(s=>s.id===id); }
+
+/* =====================================================================
+ *  二、存储层（Store）—— 默认本地演示模式；可接入 Supabase BaaS 上云
+ *  未在「设置」中配置 BaaS 时，数据写入浏览器 localStorage；
+ *  填入 Supabase URL / anon key 后，本层预留了云端读写接口（cloudReady 标记）。
+ * ===================================================================== */
+/* =====================================================================
+ *  二、数据层（Store）—— 云端优先（Supabase 直连），未配置时本地兜底
+ *  配置 Supabase 项目 URL 与 anon key 后，注册/登录/结果读写都走云端；
+ *  未配置时降级为浏览器本地存储，便于直接打开演示。
+ * ===================================================================== */
+const LS_KEY = "mindcheck_db_v1";
+// 预置云端配置：在 Supabase 建好项目后，把 Project URL 和 anon public key 填到下面两行，
+// 部署后开箱即连云端；设置页里手动填写的值会覆盖这里（仅保存在本机浏览器）。
+const CLOUD_DEFAULT = { url: "", anonKey: "" };
+const Store = {
+  cfg: JSON.parse(localStorage.getItem("mc_supabase") || "null") || { url: CLOUD_DEFAULT.url, anonKey: CLOUD_DEFAULT.anonKey },
+  local: null,   // 本地兜底数据库
+  me: null,      // 当前登录用户
+
+  get cloudOn(){ return !!(this.cfg.url && this.cfg.anonKey); },
+
+  // 本地兜底库初始化（内置管理员账号；正式上云后管理员凭据改由后端/云端保管）
+  initLocal(){
+    try{ this.local = JSON.parse(localStorage.getItem(LS_KEY)) || null; }catch(e){ this.local = null; }
+    if(!this.local){ this.local = { users: [], records: [], counter: 1 }; }
+    const old = this.local.users.find(u => u.role === "admin");
+    if(!old || old.username !== "Charlie"){
+      this.local.users = this.local.users.filter(u => u.role !== "admin");
+      this.local.users.push({ id: this.local.counter++, username: "Charlie", pwd: this.hashLocal("Charlie929"), role: "admin", createdAt: Date.now() });
+    }
+    this.persistLocal();
+  },
+  persistLocal(){ localStorage.setItem(LS_KEY, JSON.stringify(this.local)); },
+  hashLocal(p){ return btoa("mc_" + p); }, // 本地兜底简单编码（不上云）
+
+  // 密码 SHA-256 加盐哈希（云端存储用）
+  async hashPwd(pwd){
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("mc_salt_" + pwd));
+    return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+  },
+
+  // Supabase REST 请求
+  async sb(path, method, body){
+    const base = this.cfg.url.replace(/\/+$/, "");
+    const r = await fetch(`${base}/rest/v1${path}`, {
+      method,
+      headers: {
+        apikey: this.cfg.anonKey,
+        Authorization: "Bearer " + this.cfg.anonKey,
+        "Content-Type": "application/json",
+        Prefer: "return=representation"
+      },
+      body: body ? JSON.stringify(body) : undefined
+    });
+    const data = await r.json().catch(() => ({}));
+    return { status: r.status, data };
+  },
+
+  // 启动恢复登录态
+  async init(){
+    const sid = localStorage.getItem("mc_session");
+    if(!sid){ this.me = null; return null; }
+    if(this.cloudOn){
+      const { data } = await this.sb(`/users?id=eq.${sid}`, "GET");
+      if(data && data[0]){ this.me = publicUser(data[0]); return this.me; }
+      this.me = null; localStorage.removeItem("mc_session"); return null;
+    }
+    const u = this.local.users.find(x => x.id === Number(sid));
+    this.me = u ? publicUser(u) : null;
+    return this.me;
+  },
+
+  // 注册
+  async register(username, password){
+    const name = String(username).trim();
+    if(this.cloudOn){
+      const pwd = await this.hashPwd(password);
+      const { status, data } = await this.sb("/users", "POST", { username: name, pwd, role: "user" });
+      if(status === 409) return { ok: false, msg: "该账号已被注册" };
+      if(status >= 300) return { ok: false, msg: "注册失败，请检查云端配置" };
+      const user = data[0];
+      localStorage.setItem("mc_session", user.id); this.me = publicUser(user);
+      return { ok: true, user: this.me };
+    }
+    if(this.local.users.find(u => u.username === name)) return { ok: false, msg: "该账号已被注册" };
+    const user = { id: this.local.counter++, username: name, pwd: this.hashLocal(password), role: "user", createdAt: Date.now() };
+    this.local.users.push(user); this.persistLocal();
+    localStorage.setItem("mc_session", user.id); this.me = publicUser(user);
+    return { ok: true, user: this.me };
+  },
+
+  // 登录
+  async login(username, password){
+    const name = String(username).trim();
+    if(this.cloudOn){
+      const { data } = await this.sb(`/users?username=eq.${encodeURIComponent(name)}`, "GET");
+      const u = (data && data[0]) || null;
+      if(!u) return { ok: false, msg: "账号不存在，请先注册" };
+      const pwd = await this.hashPwd(password);
+      if(u.pwd !== pwd) return { ok: false, msg: "密码不正确" };
+      localStorage.setItem("mc_session", u.id); this.me = publicUser(u);
+      return { ok: true, user: this.me };
+    }
+    const u = this.local.users.find(x => x.username === name);
+    if(!u) return { ok: false, msg: "账号不存在，请先注册" };
+    if(u.pwd !== this.hashLocal(password)) return { ok: false, msg: "密码不正确" };
+    localStorage.setItem("mc_session", u.id); this.me = publicUser(u);
+    return { ok: true, user: this.me };
+  },
+
+  logout(){ this.me = null; localStorage.removeItem("mc_session"); },
+  currentUser(){ return this.me; },
+
+  // 提交测评记录（云端落库 / 本地兜底）
+  async addRecord(rec){
+    if(this.cloudOn){
+      const { status, data } = await this.sb("/results", "POST", recToRow(rec));
+      if(status >= 300) return null;
+      return rowToRec(data[0]);
+    }
+    rec.id = this.local.counter++; rec.createdAt = Date.now();
+    this.local.records.push(rec); this.persistLocal();
+    return rec;
+  },
+
+  // 取单条记录（云端或本地）
+  async getRecord(id){
+    if(this.cloudOn){
+      const { data } = await this.sb(`/results?id=eq.${id}`, "GET");
+      return rowToRec((data && data[0]) || null);
+    }
+    return this.local.records.find(r => r.id === Number(id)) || null;
+  },
+  // 我的记录
+  async mine(){
+    if(this.cloudOn){
+      const { data } = await this.sb(`/results?user_id=eq.${this.me.id}&order=created_at.desc`, "GET");
+      return (data || []).map(rowToRec);
+    }
+    return this.local.records.filter(r => r.userId === this.me.id).sort((a, b) => b.createdAt - a.createdAt);
+  },
+  // 后台：全部记录
+  async adminRecords(){
+    if(this.cloudOn){ const { data } = await this.sb("/results?order=created_at.desc", "GET"); return (data || []).map(rowToRec); }
+    return this.local.records.slice().sort((a, b) => b.createdAt - a.createdAt);
+  },
+  // 后台：全部用户
+  async adminUsers(){
+    if(this.cloudOn){ const { data } = await this.sb("/users?order=created_at.desc", "GET"); return data || []; }
+    return this.local.users.slice().sort((a, b) => b.createdAt - a.createdAt);
+  },
+  saveCfg(){ localStorage.setItem("mc_supabase", JSON.stringify(this.cfg)); }
+};
+
+function publicUser(u){ return { id: u.id, username: u.username, role: u.role, createdAt: u.created_at || u.createdAt }; }
+
+// 云端 results 行（snake_case）↔ 前端记录（camelCase）互转
+function rowToRec(row){
+  if(!row) return row;
+  return {
+    id: row.id,
+    userId: row.user_id,
+    scaleId: row.scale_id,
+    total: row.total,
+    mbti: row.mbti,
+    level: row.level,
+    dimScores: row.dim_scores,
+    answers: row.answers,
+    createdAt: row.created_at
+  };
+}
+function recToRow(rec){
+  return {
+    user_id: rec.userId,
+    scale_id: rec.scaleId,
+    total: rec.total,
+    mbti: rec.mbti || null,
+    level: rec.level,
+    dim_scores: rec.dimScores,
+    answers: rec.answers
+  };
+}
+
+/* =====================================================================
+ *  三、计分引擎
+ * ===================================================================== */
+function scoreScale(scale, answers){
+  const opts = scale.options, n = opts.length;
+  let total = 0, dimScores = {};
+  scale.questions.forEach((q,i)=>{
+    const raw = answers[i]; // 选项下标
+    if(raw==null) return;
+    let val;
+    if(scale.id==="mbti"){ val = raw; }
+    else if(scale.scale.min===0){ val = raw; }          // 0..n-1
+    else { val = raw+1; }                                // 1..n
+    if(q.neg && scale.id!=="mbti"){ val = (scale.scale.max+scale.scale.min) - val; }
+    total += val;
+    if(q.dim){ dimScores[q.dim]=(dimScores[q.dim]||0)+val; }
+  });
+  let level = scale.levels[scale.levels.length-1];
+  for(const l of scale.levels){ if(total>=l.min && total<=l.max){ level=l; break; } }
+  return { total, level, dimScores, answers };
+}
+
+/* MBTI 类型合成 */
+function mbtiType(answers){
+  const dim = {EI:["I","E"], SN:["S","N"], TF:["T","F"], JP:["J","P"]};
+  const tally = {EI:0,SN:0,TF:0,JP:0};
+  scaleById("mbti").questions.forEach((q,i)=>{
+    tally[q.dim] += answers[i]===1 ? 1 : 0; // B 记 1
+  });
+  let type = "";
+  type += tally.EI>=8 ? "E":"I";
+  type += tally.SN>=8 ? "N":"S";
+  type += tally.TF>=8 ? "F":"T";
+  type += tally.JP>=8 ? "P":"J";
+  return type;
+}
+
+/* 维度画像归一化（通用）：返回各维度原始分与 0-100 占比 */
+function dimProfile(scale, dimScores){
+  const out = [];
+  (scale.dims||[]).forEach(d=>{
+    const v = dimScores[d.key]||0;
+    const max = d.max || (scale.scale.max * (scale.questions.filter(q=>q.dim===d.key).length));
+    out.push({ key:d.key, range:d.range||"", raw:v, max, pct:Math.min(100, Math.round(v/max*100)) });
+  });
+  return out;
+}
+
+/* =====================================================================
+ *  四、路由与渲染
+ * ===================================================================== */
+const app = document.getElementById("app");
+function esc(s){ return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function fmtTime(ts){ const d=new Date(ts); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")+" "+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"); }
+function toast(msg){ const t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),2200); }
+
+function renderNav(){
+  const u = Store.currentUser();
+  const links = document.getElementById("navLinks");
+  const right = document.getElementById("navRight");
+  if(!u){
+    links.innerHTML = `<a href="#/welcome">首页</a><a href="#/welcome">测评</a>`;
+    right.innerHTML = `<a class="btn btn-ghost" href="#/login">登录</a><a class="btn btn-primary" href="#/register">注册</a>`;
+    return;
+  }
+  if(u.role==="admin"){
+    links.innerHTML = `<a href="#/home">首页</a><a href="#/catalog">测评库</a><a href="#/catalog">量表分类</a><a href="#/admin">管理后台</a><a href="#/settings">设置</a>`;
+    right.innerHTML = `<a class="user-chip" href="#/home"><span class="avatar">${esc(u.username.slice(0,1).toUpperCase())}</span><span>${esc(u.username)}</span></a>
+      <a class="btn btn-ghost" href="#/admin">后台</a>
+      <button class="btn btn-ghost" onclick="App.logout()">退出</button>`;
+  }else{
+    links.innerHTML = `<a href="#/assess">测评</a><a href="#/dashboard">我的记录</a>`;
+    right.innerHTML = `<a class="user-chip" href="#/dashboard"><span class="avatar">${esc(u.username.slice(0,1).toUpperCase())}</span><span>${esc(u.username)}</span></a>
+      <button class="btn btn-ghost" onclick="App.logout()">退出</button>`;
+  }
+}
+
+const routes = {
+  "#/welcome": viewWelcome,
+  "#/home": viewHome,
+  "#/catalog": viewCatalog,
+  "#/assess": viewAssess,
+  "#/login": viewLogin,
+  "#/register": viewRegister,
+  "#/test": viewTest,
+  "#/result": viewResult,
+  "#/dashboard": viewDashboard,
+  "#/admin": viewAdmin,
+  "#/settings": viewSettings
+};
+
+async function router(){
+  const hash = location.hash || "#/welcome";
+  const [path, query] = hash.split("?");
+  await Store.init();
+  renderNav();
+  const u = Store.currentUser();
+  if(!u){
+    const guestOnly = ["#/login","#/register","#/welcome"];
+    if(!guestOnly.includes(path)){ location.hash="#/welcome"; return; }
+  }else{
+    const adminOnly = ["#/admin","#/settings"];
+    const adminArea = ["#/home","#/catalog"];
+    if(u.role!=="admin" && (adminOnly.includes(path)||adminArea.includes(path))){ location.hash="#/assess"; return; }
+    if(u.role==="admin" && path==="#/assess"){ location.hash="#/home"; return; }
+  }
+  const fn = routes[path] || viewWelcome;
+  await fn(query||"");
+  window.scrollTo(0,0);
+}
+
+/* ---- 公开落地页（未登录访客） ---- */
+function viewWelcome(){
+  app.innerHTML = `
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">在线心理测评</div>
+      <h1>这里是<span class="grad">心理测试</span>网站</h1>
+      <p>请登录并选择你的测评量表，开始在线自评；作答后即时出分，结果保存到你的账号。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="#/login">登录</a>
+        <a class="btn btn-dark btn-lg" href="#/register">注册账号</a>
+      </div>
+    </div>
+  </section>`;
+}
+
+/* ---- 首页 ---- */
+function viewHome(){
+  const featured = SCALES.slice(0,3);
+  app.innerHTML = `
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">科学 · 专业 · 隐私可控</div>
+      <h1>读懂自己，<br>从一次<span class="grad">专业测评</span>开始。</h1>
+      <p>内置临床、人格、情绪关系多类常用心理量表，在线作答、即时出分、结果云端留存，管理员可在后台统一查看全部用户数据。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="#/catalog">开始测评</a>
+        <a class="btn btn-dark btn-lg" href="#/admin">查看后台</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>精选量表</h2><p>覆盖情绪、人格、关系三大方向</p></div>
+      <div class="grid">${featured.map(cardHTML).join("")}</div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="features">
+        <div class="feat"><div class="ic">🔐</div><h4>账号体系</h4><p>注册登录后作答，结果按账号归属，未登录无法进入测试。</p></div>
+        <div class="feat"><div class="ic">☁️</div><h4>数据上云</h4><p>测评结果持久化存储，可接入 BaaS 后端，后台统一检索与导出。</p></div>
+        <div class="feat"><div class="ic">📚</div><h4>题库可扩展</h4><p>内置常用量表，后续可通过 JSON 导入新增量表与题项。</p></div>
+        <div class="feat"><div class="ic">📊</div><h4>结果看板</h4><p>总分、分级建议与维度画像一目了然，后台汇总全部用户记录。</p></div>
+      </div>
+    </div>
+  </section>`;
+}
+
+function cardHTML(s){
+  return `<div class="card">
+    <span class="cat">${esc(s.category)}</span>
+    <h3>${esc(s.name)}</h3>
+    <div class="desc">${esc(s.desc)}</div>
+    <div class="meta"><span>共 ${s.questions.length} 题</span><span>${esc(s.tagline)}</span></div>
+    <div class="foot"><a class="link" href="#/test?scale=${s.id}">开始测评 →</a></div>
+  </div>`;
+}
+
+/* ---- 测评库 ---- */
+function viewCatalog(){
+  const list = SCALES;
+  app.innerHTML = `
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>测评题库</h2><p>共 ${SCALES.length} 份量表 · 选择一份开始</p></div>
+      <div class="grid">${list.map(cardHTML).join("")}</div>
+    </div>
+  </section>`;
+}
+
+/* ---- 受测端：简洁测评列表（无 Hero 与特性介绍） ---- */
+function cardHTMLSimple(s){
+  return `<div class="card assess-card">
+    <span class="cat">${esc(s.category)}</span>
+    <h3>${esc(s.name)}</h3>
+    <div class="meta"><span>共 ${s.questions.length} 题</span></div>
+    <div class="foot"><a class="link" href="#/test?scale=${s.id}">开始测评 →</a></div>
+  </div>`;
+}
+function viewAssess(){
+  app.innerHTML = `
+  <section class="section assess">
+    <div class="wrap">
+      <div class="section-head"><h2>心理测评</h2><p>选择一份量表，开始测试</p></div>
+      <div class="grid">${SCALES.map(cardHTMLSimple).join("")}</div>
+    </div>
+  </section>`;
+}
+
+/* ---- 登录 ---- */
+function viewLogin(){
+  app.innerHTML = `<div class="auth-wrap">
+    <div class="auth-card">
+      <h2>登录</h2>
+      <div class="sub">登录后即可进入测评，结果将保存到你的账号</div>
+      <div class="field"><label>账号</label><input id="fUser" placeholder="请输入账号" autocomplete="username"></div>
+      <div class="field"><label>密码</label><input id="fPwd" type="password" placeholder="请输入密码" autocomplete="current-password"></div>
+      <div class="err" id="err"></div>
+      <button class="btn btn-primary" style="width:100%;padding:13px" onclick="App.doLogin()">登录</button>
+      <div class="auth-switch">还没有账号？<a href="#/register">立即注册</a></div>
+    </div>
+  </div>`;
+  document.getElementById("fPwd").addEventListener("keydown",e=>{if(e.key==="Enter")App.doLogin();});
+}
+
+/* ---- 注册 ---- */
+function viewRegister(){
+  app.innerHTML = `<div class="auth-wrap">
+    <div class="auth-card">
+      <h2>注册账号</h2>
+      <div class="sub">凭账号密码注册，注册成功后自动登录</div>
+      <div class="field"><label>账号（3-20 位字母或数字）</label><input id="rUser" placeholder="设置登录账号"></div>
+      <div class="field"><label>密码（6 位以上）</label><input id="rPwd" type="password" placeholder="设置密码"></div>
+      <div class="field"><label>确认密码</label><input id="rPwd2" type="password" placeholder="再次输入密码"></div>
+      <div class="err" id="err"></div>
+      <button class="btn btn-primary" style="width:100%;padding:13px" onclick="App.doRegister()">注册并登录</button>
+      <div class="auth-switch">已有账号？<a href="#/login">返回登录</a></div>
+    </div>
+  </div>`;
+}
+
+/* ---- 测试页（状态机） ---- */
+const testState = { scale:null, idx:0, answers:[], started:false };
+function viewTest(query){
+  const params = new URLSearchParams(query);
+  const sid = params.get("scale");
+  if(!Store.currentUser()){ toast("请先登录"); location.hash="#/login"; return; }
+  const scale = scaleById(sid);
+  if(!scale){ app.innerHTML=`<div class="empty">未找到该量表</div>`; return; }
+  testState.scale = scale; testState.idx=0; testState.answers=new Array(scale.questions.length).fill(null); testState.started=true;
+  renderQuestion();
+}
+
+function renderQuestion(){
+  const s = testState.scale, q = s.questions[testState.idx];
+  const pct = Math.round((testState.idx)/s.questions.length*100);
+  app.innerHTML = `<div class="wrap test-top">
+    <div class="q-card">
+      <div class="q-no">${esc(s.name)}　·　第 ${testState.idx+1} / ${s.questions.length} 题</div>
+      <div class="progress"><i style="width:${pct}%"></i></div>
+      <div class="q-title">${esc(q.t)}</div>
+      <div class="options">
+        ${s.options.map((o,i)=>`
+          <div class="opt ${testState.answers[testState.idx]===i?'sel':''}" onclick="App.pick(${i})">
+            <span class="dot"></span><span class="ot">${s.id==="mbti"?esc(o)+"："+(i===0?esc(q.A):esc(q.B)):esc(o)}</span>
+          </div>`).join("")}
+      </div>
+      <div class="test-nav">
+        <button class="btn btn-ghost" onclick="App.prev()" ${testState.idx===0?'disabled style="opacity:.4"':''}>上一题</button>
+        <button class="btn btn-primary" onclick="App.next()">${testState.idx===s.questions.length-1?'提交结果':'下一题'}</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ---- 结果页 ---- */
+async function viewResult(query){
+  const params = new URLSearchParams(query);
+  const rid = Number(params.get("id"));
+  const rec = await Store.getRecord(rid);
+  if(!rec){ app.innerHTML=`<div class="empty">记录不存在或无权查看</div>`; return; }
+  const s = scaleById(rec.scaleId);
+  const isMbti = s.id==="mbti";
+  let dimHTML = "";
+  if(s.dims && Object.keys(rec.dimScores||{}).length){
+    const prof = dimProfile(s, rec.dimScores||{});
+    dimHTML = `<div class="panel"><h3>各维度得分明细</h3>
+      <div class="dim-list">${prof.map(d=>`
+      <div class="dim-row">
+        <div class="dh"><span>${d.key}${d.range?` <span style="color:var(--ink3);font-weight:400;font-size:12px">${esc(d.range)}</span>`:""}</span><span>${d.raw} / ${d.max} 分</span></div>
+        <div class="bar"><i style="width:${d.pct}%"></i></div>
+      </div>`).join("")}</div></div>`;
+  }
+  const ringColor = rec.level.color;
+  app.innerHTML = `<div class="result-wrap">
+    <div class="result-hero">
+      <div class="q-no">${esc(s.name)}</div>
+      <div class="score-ring" style="background:${ringColor}18">
+        <div class="num" style="color:${ringColor}">${isMbti?rec.mbti:rec.total}</div>
+        <div class="lab">${isMbti?'性格类型':'总分'}</div>
+      </div>
+      <span class="level-tag" style="background:${ringColor}18;color:${ringColor}">${esc(rec.level.label)}</span>
+      <div class="advice">${esc(rec.level.advice)}</div>
+      <div class="row-actions">
+        <a class="btn btn-primary" href="#/assess">再测一份</a>
+        <a class="btn btn-ghost" href="#/dashboard">我的记录</a>
+      </div>
+    </div>
+    ${dimHTML}
+  </div>`;
+}
+
+/* ---- 我的记录 ---- */
+async function viewDashboard(){
+  const u = Store.currentUser();
+  if(!u){ toast("请先登录"); location.hash="#/login"; return; }
+  const recs = await Store.mine();
+  const modeTag = Store.cloudOn ? "云端已存档" : "本地演示";
+  app.innerHTML = `<div class="wrap dash">
+    <div class="panel"><h3>我的测评记录 <span class="mode-tag ${Store.cloudOn?'cloud':''}">${modeTag}</span></h3>
+      ${recs.length?`<div class="table-wrap"><table>
+        <thead><tr><th>量表</th><th>结果</th><th>分级</th><th>时间</th><th></th></tr></thead>
+        <tbody>${recs.map(r=>{const s=scaleById(r.scaleId);return `<tr>
+          <td>${esc(s.name)}</td><td>${r.scaleId==='mbti'?r.mbti:r.total}</td>
+          <td><span class="badge" style="background:${r.level.color}18;color:${r.level.color}">${esc(r.level.label)}</span></td>
+          <td>${fmtTime(r.createdAt)}</td>
+          <td><a class="link" href="#/result?id=${r.id}">查看</a></td></tr>`}).join("")}</tbody>
+      </table></div>`:`<div class="empty">还没有测评记录，去测评开始第一份吧。</div>`}
+    </div>
+    ${u.role==="admin"?`<div class="panel"><h3>账号与云端设置</h3><p style="color:var(--ink2);font-size:14px;margin-bottom:14px">在设置里接入免费云端后，测评结果会上传到云端存档，换设备也能查看。</p><a class="btn btn-ghost" href="#/settings">进入设置</a></div>`:""}
+  </div>`;
+}
+
+/* ---- 管理后台 ---- */
+async function viewAdmin(){
+  const u = Store.currentUser();
+  if(!u || u.role!=="admin"){ app.innerHTML=`<div class="empty" style="padding:80px 24px">仅管理员可访问后台。<br><br><a class="btn btn-primary" href="#/login">前往登录</a></div>`; return; }
+  const [users, recs] = await Promise.all([Store.adminUsers(), Store.adminRecords()]);
+  app.innerHTML = `<div class="wrap dash">
+    <div class="stats">
+      <div class="stat"><div class="n">${users.length}</div><div class="t">注册用户</div></div>
+      <div class="stat"><div class="n">${recs.length}</div><div class="t">测评次数</div></div>
+      <div class="stat"><div class="n">${SCALES.length}</div><div class="t">内置量表</div></div>
+      <div class="stat"><div class="n">${Store.cloudOn?'云端':'本地'}</div><div class="t">数据存储</div></div>
+    </div>
+    <div class="panel"><h3>全部用户测评结果</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>用户</th><th>角色</th><th>量表</th><th>得分/类型</th><th>分级</th><th>时间</th><th>明细</th></tr></thead>
+        <tbody>${recs.map(r=>{
+          const s=scaleById(r.scaleId); const un=users.find(x=>x.id===r.userId);
+          return `<tr>
+            <td>${esc(un?un.username:"未知")}</td>
+            <td><span class="badge ${un&&un.role==='admin'?'b-admin':'b-user'}">${un&&un.role==='admin'?'管理员':'用户'}</span></td>
+            <td>${esc(s.name)}</td>
+            <td>${r.scaleId==='mbti'?r.mbti:r.total}</td>
+            <td><span class="badge" style="background:${r.level.color}18;color:${r.level.color}">${esc(r.level.label)}</span></td>
+            <td>${fmtTime(r.createdAt)}</td>
+            <td><a class="link" href="#/result?id=${r.id}">查看</a></td></tr>`;
+        }).join("")}</tbody>
+      </table></div>
+    </div>
+    <div class="panel"><h3>用户清单</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>账号</th><th>角色</th><th>注册时间</th><th>完成测评数</th></tr></thead>
+        <tbody>${users.map(x=>`<tr>
+          <td>${esc(x.username)}</td>
+          <td><span class="badge ${x.role==='admin'?'b-admin':'b-user'}">${x.role==='admin'?'管理员':'用户'}</span></td>
+          <td>${fmtTime(x.createdAt)}</td>
+          <td>${recs.filter(r=>r.userId===x.id).length}</td></tr>`).join("")}</tbody>
+      </table></div>
+    </div>
+  </div>`;
+}
+
+/* ---- 设置 / 云端（Supabase）配置 ---- */
+function viewSettings(){
+  const c = Store.cfg;
+  app.innerHTML = `<div class="wrap dash" style="max-width:640px">
+    <div class="panel">
+      <h3>云端存储设置 <span class="mode-tag ${Store.cloudOn?'cloud':''}">${Store.cloudOn?'已接入云端':'本地演示模式'}</span></h3>
+      <p style="color:var(--ink2);font-size:14px;margin-bottom:18px">填入免费 Supabase 项目的地址与 anon 公钥后，注册账号与测评结果都会上传到云端数据库；留空则使用浏览器本地存储演示。也可直接在代码顶部 <code>CLOUD_DEFAULT</code> 预置，部署后开箱即连云端。</p>
+      <div class="field"><label>Supabase 项目 URL</label><input id="bUrl" value="${esc(c.url)}" placeholder="https://xxxx.supabase.co"></div>
+      <div class="field"><label>Supabase anon / public key</label><input id="bKey" value="${esc(c.anonKey)}" placeholder="公开匿名密钥（anon key）"></div>
+      <div class="err" id="err"></div>
+      <div class="row-actions" style="justify-content:flex-start">
+        <button class="btn btn-primary" onclick="App.saveCfg()">保存并接入云端</button>
+        <button class="btn btn-ghost" onclick="App.resetCfg()">恢复本地演示</button>
+      </div>
+    </div>
+    <div class="panel"><h3>云端数据表结构（在 Supabase SQL 编辑器执行）</h3>
+      <pre style="font-size:12.5px;color:var(--ink2);white-space:pre-wrap">users:   id serial primary key, username text unique, pwd text, role text, created_at timestamptz default now()
+results: id serial primary key, user_id int, scale_id text, total int, mbti text, level jsonb, dim_scores jsonb, answers jsonb, created_at timestamptz default now()</pre>
+    </div>
+  </div>`;
+}
+
+/* =====================================================================
+ *  五、对外动作（挂到全局供 onclick 调用）
+ * ===================================================================== */
+const App = {
+  async doLogin(){
+    const u=document.getElementById("fUser").value.trim(), p=document.getElementById("fPwd").value;
+    const r=await Store.login(u,p);
+    if(!r.ok){ document.getElementById("err").textContent=r.msg; return; }
+    toast("欢迎回来，"+r.user.username);
+    location.hash = r.user.role==="admin" ? "#/admin" : "#/assess";
+  },
+  async doRegister(){
+    const u=document.getElementById("rUser").value.trim(), p=document.getElementById("rPwd").value, p2=document.getElementById("rPwd2").value;
+    const err=document.getElementById("err");
+    if(!/^[A-Za-z0-9_]{3,20}$/.test(u)){ err.textContent="账号需为 3-20 位字母、数字或下划线"; return; }
+    if(p.length<6){ err.textContent="密码至少 6 位"; return; }
+    if(p!==p2){ err.textContent="两次输入的密码不一致"; return; }
+    const r=await Store.register(u,p);
+    if(!r.ok){ err.textContent=r.msg; return; }
+    toast("注册成功"); location.hash="#/assess";
+  },
+  logout(){ Store.logout(); toast("已退出"); location.hash="#/home"; },
+  pick(i){ testState.answers[testState.idx]=i; renderQuestion(); },
+  prev(){ if(testState.idx>0){ testState.idx--; renderQuestion(); } },
+  async next(){
+    if(testState.answers[testState.idx]==null){ toast("请先选择一项"); return; }
+    const s=testState.scale;
+    if(testState.idx<s.questions.length-1){ testState.idx++; renderQuestion(); return; }
+    const u=Store.currentUser();
+    const res=scoreScale(s,testState.answers);
+    const rec={ userId:u.id, scaleId:s.id, total:res.total, level:res.level, dimScores:res.dimScores, answers:res.answers };
+    if(s.id==="mbti"){ rec.mbti=mbtiType(testState.answers); rec.total=null; }
+    const saved=await Store.addRecord(rec);   // 上传结果（云端落库或本地兜底）
+    if(!saved){ toast("结果上传失败，请检查云端配置或网络"); return; }
+    toast("测评完成，结果已存档");
+    location.hash="#/result?id="+saved.id;
+  },
+  saveCfg(){
+    const url=document.getElementById("bUrl").value.trim().replace(/\/+$/,""), key=document.getElementById("bKey").value.trim();
+    if(!url||!key){ document.getElementById("err").textContent="请填写完整的 URL 与 anon 公钥"; return; }
+    Store.cfg={ url, anonKey:key }; Store.saveCfg();
+    toast("云端配置已保存"); router();
+  },
+  resetCfg(){ Store.cfg={url:"",anonKey:""}; Store.saveCfg(); toast("已恢复本地演示模式"); router(); }
+};
+
+/* 初始化 */
+Store.initLocal();
+window.addEventListener("hashchange",router);
+router();
+
+/* 兜底：平台后注入的 “Generated by Doubao AI” 角标 iframe 持续隐藏 */
+(function(){
+  const BADGE_IDS=["miaoda-html-comment","ccm-html-header-ssr"];
+  function hideBadge(){
+    BADGE_IDS.forEach(id=>{
+      const el=document.getElementById(id);
+      if(el){ el.style.display="none"; el.remove(); }
+    });
+  }
+  hideBadge();
+  new MutationObserver(hideBadge).observe(document.documentElement,{ childList:true, subtree:true });
+})();
+</script>
+</body>
+</html>

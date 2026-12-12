@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.huanyuan.mindcheck" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>MindCheck</name>
+    <description>
+        MindCheck 心理测评平台，内置常用心理与精神科量表自评与结果查看。作者 Huanyuan（淮远）。
+    </description>
+    <author email="dev@huanyuan.local" href="https://huanyuan.local">
+        Huanyuan（淮远）
+    </author>
+    <content src="index.html" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+
+    <platform name="android">
+        <icon src="res/icons/mipmap-mdpi.png" density="mdpi" />
+        <icon src="res/icons/mipmap-hdpi.png" density="hdpi" />
+        <icon src="res/icons/mipmap-xhdpi.png" density="xhdpi" />
+        <icon src="res/icons/mipmap-xxhdpi.png" density="xxhdpi" />
+        <icon src="res/icons/mipmap-xxxhdpi.png" density="xxxhdpi" />
+    </platform>
+</widget>
