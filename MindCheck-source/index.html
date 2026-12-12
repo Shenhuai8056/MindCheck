@@ -837,7 +837,7 @@ const LS_KEY = "mindcheck_db_v1";
 // 部署后开箱即连云端；设置页里手动填写的值会覆盖这里（仅保存在本机浏览器）。
 const CLOUD_DEFAULT = { url: "", anonKey: "" };
 const Store = {
-  cfg: JSON.parse(localStorage.getItem("mc_supabase") || "null") || { url: https://gbrhzazvhaclrnauctcn.supabase.co, anonKey: sb_publishable_itISJBG7L_SHGg_0Wkn6wg_whngcoTC },
+  cfg: JSON.parse(localStorage.getItem("mc_supabase") || "null") || { url: "https://gbrhzazvhaclrnauctcn.supabase.co", anonKey: "sb_publishable_itISJBG7L_SHGg_0Wkn6wg_whngcoTC" },
   local: null,   // 本地兜底数据库
   me: null,      // 当前登录用户
 
